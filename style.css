@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&family=Playfair+Display&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  color: green;
+}
+
+h1, strong {
+  color: purple;
+}
+
+header h1 {
+  color: white;
+}
+
+p, em {
+  color: gray;
+}
+
+header {
+  background: #333;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #555;
+  list-style: none;
+  margin: 0;
+  padding: 15px 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.content {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.sidebar {
+  background: #e5e5e5;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+ul {
+  border: 5px solid orange;
+}
+
+ol {
+  border: 2px solid purple;
+}
+
+ul, ol {
+  padding: 10px 25px;
+  border-radius: 6px;
+}
+
+footer {
+  text-align: center;
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+
+a:focus {
+  outline: 2px solid yellow;
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+}
